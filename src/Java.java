@@ -3,7 +3,7 @@ import java.io.FileNotFoundException;
 import java.util.ArrayList;
 import java.util.Random;
 import java.util.Scanner;
-public class Java {
+public class Java{
     static final int A=6;
     static final int B=1;
     public static void main(String[] args) {
